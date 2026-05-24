@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova City RP // Правила</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap');
+
+        :root {
+            --bg-color: #0a0a12;
+            --panel-bg: rgba(16, 16, 30, 0.75);
+            --neon-pink: #ff007f;
+            --neon-cyan: #00f3ff;
+            --neon-purple: #9d00ff;
+            --text-color: #cdd6f4;
+            --danger: #ef4444;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            background-image: 
+                radial-gradient(at 10% 20%, rgba(157, 0, 255, 0.1) 0px, transparent 50%),
+                radial-gradient(at 90% 80%, rgba(0, 243, 255, 0.08) 0px, transparent 50%);
+            color: var(--text-color);
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.8rem;
+            color: #fff;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            margin: 0 0 10px 0;
+            text-shadow: 
+                0 0 5px #fff,
+                0 0 10px var(--neon-cyan),
+                0 0 20px var(--neon-cyan),
+                0 0 40px var(--neon-cyan);
+            animation: glitch 3s infinite alternate;
+        }
+
+        .subtitle {
+            font-family: 'Orbitron', sans-serif;
+            color: var(--neon-pink);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.9rem;
+            text-shadow: 0 0 8px var(--neon-pink);
+        }
+
+        .rules-section {
+            background: var(--panel-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(0, 243, 255, 0.2);
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.5), inset 0 0 15px rgba(157, 0, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .rules-section:hover {
+            border-color: var(--neon-pink);
+            box-shadow: 0 0 20px rgba(255, 0, 127, 0.2);
+            transform: translateY(-2px);
+        }
+
+        h2 {
+            font-family: 'Orbitron', sans-serif;
+            color: #fff;
+            font-size: 1.4rem;
+            margin-top: 0;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: 10px;
+        }
+
+        h2::before {
+            content: '// ';
+            color: var(--neon-cyan);
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        ol, ul {
+            padding-left: 20px;
+            margin: 0;
+        }
+
+        li {
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        li::marker {
+            color: var(--neon-cyan);
+            font-weight: bold;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        strong {
+            color: #fff;
+            text-shadow: 0 0 5px rgba(255, 255, 255, 0.3);
+        }
+
+        .punishment {
+            background: rgba(239, 68, 68, 0.1);
+            color: var(--danger);
+            padding: 2px 10px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            border: 1px solid var(--danger);
+            margin-left: 10px;
+            display: inline-block;
+        }
+
+        .explanation {
+            color: var(--text-color);
+            opacity: 0.6;
+            font-style: italic;
+            margin-top: 5px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.8rem;
+            color: rgba(205, 214, 244, 0.4);
+        }
+
+        @keyframes glitch {
+            0%, 95%, 100% { text-shadow: 0 0 5px #fff, 0 0 10px var(--neon-cyan), 0 0 20px var(--neon-cyan); }
+            96% { text-shadow: 0 0 5px #fff, 0 0 10px var(--neon-pink), 0 0 20px var(--neon-pink); }
+            98% { text-shadow: 0 0 2px #fff, 0 0 5px var(--neon-purple), 0 0 10px var(--neon-purple); }
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 1.8rem; }
+            body { padding: 20px 10px; }
+            .rules-section { padding: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>NOVA CITY RP</h1>
+            <div class="subtitle">SYSTEM_RULES // ВЕРСИЯ 1.0.4</div>
+        </header>
+
+        <div class="rules-section">
+            <h2>ОБЩАЯ СИСТЕМНАЯ БЕЗОПАСНОСТЬ</h2>
+            <ol>
+                <li><strong>[6.0] ERP (EroticRP) <span class="punishment">3d / 7d / 30d ban / Perm ban</span></strong><br>Запрещается проявление 18+ действий. Движения вперед/назад, или же отыгровки в чате.</li>
+                <li><strong>[6.1] Уход от РП (RP) <span class="punishment">1d - 7d ban</span></strong><br>Выход из игры, перезаход на роль, попытка избежать РП, игнорирование РП.</li>
+                <li><strong>[6.2] Отыгровки в свою сторону <span class="punishment">На усмотрение</span></strong><br>Использование команд (например, /try) для получения необоснованного преимущества.<div class="explanation">Пример: попытка найти вещества в багажнике без оснований.</div></li>
+                <li><strong>[6.3] Выдача себя за администрацию <span class="punishment">3d / 7d / 14d ban</span></strong><br>Запрещено выдавать себя за администратора или разработчика игры.</li>
+                <li><strong>[6.4] Обман администрации <span class="punishment">3d / 7d / 14d / 30d ban</span></strong><br>Предоставление заведомо ложной информации сотрудникам администрации.</li>
+                <li><strong>[6.5] Наручники/Дубинка в ПВП <span class="punishment">jail 10-15m / 1d ban</span></strong><br>Запрещено бежать на вооруженного игрока с дубинкой или наручниками (PowerGaming). Разрешено использовать только при нападении со спины.</li>
+                <li><strong>[6.6] NLR (NewLifeRule) <span class="punishment">На усмотрение</span></strong><br>Запрещено возвращаться и предъявлять претензии убийце сразу после возрождения.<div class="explanation">Пояснение: События последних 5 минут после смерти забываются.</div></li>
+            </ol>
+        </div>
+
+        <div class="rules-section">
+            <h2>ПРАВИЛА ИГРОВЫХ СЕКТОРОВ</h2>
+            <ol>
+                <li><strong>[7.0] Упоминание политики <span class="punishment">1d - 3d ban</span></strong><br>Любые political-дискуссии и провокации запрещены.</li>
+                <li><strong>[7.1] Оскорбление религий <span class="punishment">1d / 3d / 7d / 14d ban</span></strong><br>Проявление неуважения или прямые оскорбления на почве вероисповедания.</li>
+                <li><strong>[7.2] Террористические акты <span class="punishment">1d - 3d ban</span></strong><br>Запрещено устраивать теракты без предварительного одобрения администрации.</li>
+            </ol>
+        </div>
+
+        <div class="rules-section">
+            <h2>КОДЕКС АДМИНИСТРАЦИИ</h2>
+            <ul>
+                <li>Модераторы обязаны беспристрастно следить за порядком в секторах и выдавать наказания строго согласно встроенному логу нарушений.</li>
+                <li>Решение Высшего Совета (Разработчиков) является окончательным и не подлежит локальному обжалованию.</li>
+            </ul>
+        </div>
+
+        <footer>
+            &copy; 2026 NOVA CITY DEVELOPMENT. ALL RIGHTS RESERVED. DATA_STATUS: SECURE.
+        </footer>
+    </div>
+
+</body>
+</html>
